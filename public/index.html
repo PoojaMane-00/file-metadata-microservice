@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>File Metadata Microservice</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 2rem;
+        background-color: #f9f9f9;
+      }
+
+      .container {
+        max-width: 600px;
+        margin: auto;
+        padding: 2rem;
+        background: white;
+        border-radius: 8px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      }
+
+      h1,
+      h2 {
+        text-align: center;
+      }
+
+      .view {
+        margin-top: 1.5rem;
+        text-align: center;
+      }
+
+      #inputfield {
+        margin-bottom: 1rem;
+      }
+
+      #button {
+        display: block;
+        margin: 1rem auto;
+        padding: 0.5rem 1.5rem;
+        background-color: #007bff;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+      }
+
+      #button:hover {
+        background-color: #0056b3;
+      }
+
+      .footer {
+        text-align: center;
+        margin-top: 2rem;
+        color: #666;
+      }
+
+      .footer a {
+        color: #007bff;
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>API Project: File Metadata Microservice</h1>
+      <h2>Usage:</h2>
+      <p>Please Upload a File ...</p>
+      <div class="view">
+        <h3 id="output"></h3>
+        <form
+          enctype="multipart/form-data"
+          method="POST"
+          action="/api/fileanalyse"
+        >
+          <input id="inputfield" type="file" name="upfile" />
+          <input id="button" type="submit" value="Upload" />
+        </form>
+      </div>
+    </div>
+    <div class="footer">
+      <p>
+        by
+        <a href="https://github.com/PoojaMane-00">Pooja Mane</a>
+      </p>
+    </div>
+  </body>
+</html>
